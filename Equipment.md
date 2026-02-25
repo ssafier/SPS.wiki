@@ -1,4 +1,4 @@
 * Power Rack
-* Treadmill
+* [treadmill](https://github.com/ssafier/SPS/wiki/Treadmill)
 * Yoga Mat
 * Massage Table
