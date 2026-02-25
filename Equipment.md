@@ -1,3 +1,4 @@
+* [Vending Machine](https://github.com/ssafier/SPS/wiki/Standard-distribution-system)
 * [Power Rack](https://github.com/ssafier/SPS/wiki/Power-Rack)
 * [Treadmill](https://github.com/ssafier/SPS/wiki/Treadmill)
 * [Yoga Mat](https://github.com/ssafier/SPS/wiki/Yoga)
