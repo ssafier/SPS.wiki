@@ -1,6 +1,8 @@
 Welcome to the SPS wiki!
 
 SPS was designed with the help of Google Gemini to be a realistic exercise system for SecondLife.
+
+[Quick start guide](https://github.com/ssafier/SPS/wiki/Quick-Start)
 # Code
 [Structure](https://github.com/ssafier/SPS/wiki/File-Structure)
 
