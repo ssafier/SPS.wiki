@@ -1,1 +1,1 @@
-place holder
+[Power Rack](https://i.gyazo.com/16fad923bc6dc37140654bf1f2f0e752.png)
